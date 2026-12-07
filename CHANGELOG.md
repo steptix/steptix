@@ -47,6 +47,14 @@ without the macro or tool ever running. The message says which folder
 Steptix was not given and how to supply it (SPEC-macros.md §7). The
 computer-mode message is reworded the same way.
 
+### Changed — `@steptix/aigateway` 1.6.0-beta.2
+
+The AI client library moves from `1.5.0-beta.1` to `1.6.0-beta.2`. The new
+version sends `openai/` requests that carry OpenAI's computer tool to the
+Responses API, and it carries images inside tool results. Steptix sends
+neither: its calls are JSON-mode messages with no tools, and those go out as
+before. The library's own dependencies are unchanged.
+
 ### Added — accessibility snapshots are the default
 
 - **The model is shown an accessibility snapshot, and names the element by
